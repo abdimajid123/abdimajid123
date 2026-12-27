@@ -20,9 +20,9 @@
 ```yaml
 Name:     Abdimajid Abdirahman Ibrahim
 Role:     Full-Stack Developer
-Company:  Astaan Tech
+Company:  Astaan Media
 Location: Somalia / Mogadishu
-Email:    abdimajidabdirahman35@gmail.com
+Email:    abdimajidabdirahmanibrahim@gmail.com
 ```
 
 **What I Do:**
@@ -38,7 +38,7 @@ Email:    abdimajidabdirahman35@gmail.com
 
 <div align="center">
 
-![Years of Experience](https://img.shields.io/badge/Years%20of%20Experience-6%2B-7b2ff7?style=for-the-badge&logo=calendar&logoColor=white)
+![Years of Experience](https://img.shields.io/badge/Years%20of%20Experience-3%2B-7b2ff7?style=for-the-badge&logo=calendar&logoColor=white)
 ![Projects Built](https://img.shields.io/badge/Projects%20Built-20%2B-f107a3?style=for-the-badge&logo=rocket&logoColor=white)
 ![Mobile Apps](https://img.shields.io/badge/Mobile%20Apps-5%2B-7b2ff7?style=for-the-badge&logo=android&logoColor=white)
 ![APIs Built](https://img.shields.io/badge/APIs%20Built-10%2B-f107a3?style=for-the-badge&logo=server&logoColor=white)
@@ -119,7 +119,7 @@ Email:    abdimajidabdirahman35@gmail.com
 
 | 🏢 Company | 💼 Role | 📅 Period |
 |-----------|---------|----------|
-| **Astaan Tech** | Full-Stack Developer | 2022 — Present |
+| **Astaan Media** | Software Developer | May 2023 — Present |
 
 </div>
 
@@ -162,7 +162,7 @@ Email:    abdimajidabdirahman35@gmail.com
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdimajidabdirahman35@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdimajidabdirahmanibrahim@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdimajid123)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/abdimajiid_abdirahman/)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/abdimajiid.abdirahman.9)
